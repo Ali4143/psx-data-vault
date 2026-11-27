@@ -14,6 +14,7 @@ Env overrides:
 """
 from __future__ import annotations
 
+from datetime import datetime
 import os
 
 import pandas as pd
@@ -24,7 +25,8 @@ NAME = "tradingview"
 
 EXCHANGE = os.environ.get("TV_EXCHANGE", "PSX")
 N_BARS = int(os.environ.get("TV_N_BARS", "5000"))
-INDEX_TZ = os.environ.get("TV_INDEX_TZ", PKT)
+# tvDatafeed returns naive timestamps in the machine's local timezone (CET on PC, UTC on GitHub CI, PKT in Pakistan)
+INDEX_TZ = os.environ.get("TV_INDEX_TZ") or datetime.now().astimezone().tzinfo
 COLS = ["open", "high", "low", "close", "volume"]
 
 _client = None
