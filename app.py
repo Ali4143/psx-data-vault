@@ -4,10 +4,13 @@ Run:  streamlit run app.py --server.port 8504
 """
 from __future__ import annotations
 
+import io
 import json
+import os
 import re
 import subprocess
 import sys
+import urllib.request
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -19,16 +22,48 @@ import vault_core as vc
 st.set_page_config(page_title="PSX Data Vault", layout="wide")
 
 VAULT_LIMIT_MB = 1000.0
+VAULT_REPO = os.environ.get("PSX_VAULT_REPO", "Ali4143/psx-data-vault")
+VAULT_RAW = f"https://raw.githubusercontent.com/{VAULT_REPO}/data"
+VAULT_ACTIONS_URL = f"https://github.com/{VAULT_REPO}/actions"
 LOG_FILE = vc.log_dir() / "last_run.log"
 SYMBOL_RE = re.compile(r"^[A-Z0-9]{1,15}$")
 
 
 # ---------- helpers ----------
+@st.cache_data(ttl=60, show_spinner=False)
+def _fetch_remote_health() -> dict | None:
+    try:
+        req = urllib.request.Request(f"{VAULT_RAW}/health/vault_health.json", headers={"User-Agent": "PSX-Vault-UI/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return None
+
+
+@st.cache_data(ttl=120, show_spinner=False)
+def _fetch_remote_symbol(symbol: str) -> pd.DataFrame | None:
+    try:
+        req = urllib.request.Request(f"{VAULT_RAW}/data/{symbol}_1m.parquet", headers={"User-Agent": "PSX-Vault-UI/1.0"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            df = pd.read_parquet(io.BytesIO(resp.read()))
+        df.index = pd.DatetimeIndex(pd.to_datetime(df.index))
+        return df.sort_index()
+    except Exception:
+        return None
+
+
 def load_health() -> dict | None:
     path = vc.health_dir() / "vault_health.json"
-    if not path.exists():
-        return None
-    return json.loads(path.read_text(encoding="utf-8"))
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return _fetch_remote_health()
+
+
+def load_symbol_df(symbol: str) -> pd.DataFrame | None:
+    df = vc.read_symbol(symbol)
+    if df is not None and not df.empty:
+        return df
+    return _fetch_remote_symbol(symbol)
 
 
 def flash(msg: str) -> None:
@@ -88,7 +123,7 @@ def render_inspector(view: pd.DataFrame | None) -> None:
     symbol = st.selectbox("Symbol", view["symbol"].tolist())
     lookback = st.slider("Sessions to show", 1, 10, 3)
 
-    df = vc.read_symbol(symbol)
+    df = load_symbol_df(symbol)
     if df is None or df.empty:
         st.warning("No data file for this symbol yet.")
         return
@@ -167,7 +202,12 @@ def render_universe() -> None:
 
 
 # ---------- page ----------
-st.title("PSX Data Vault")
+st.title("🏛️ PSX Data Vault (1-Min Backup Archive)")
+st.caption(
+    f"☁️ **Auto-Scraper:** GitHub Actions (Mon–Fri, har 15 min · PC band ho tab bhi) · "
+    f"⚙️ **60-Day Keep-Alive (1.5 mahine mein 1 dafa click karke `Run workflow` chalayein):** "
+    f"[{VAULT_ACTIONS_URL}]({VAULT_ACTIONS_URL})"
+)
 health = load_health()
 render_kpis(health)
 view = render_health_table(health)
