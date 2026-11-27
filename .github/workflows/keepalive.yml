@@ -1,0 +1,28 @@
+name: psx-vault-keepalive
+
+on:
+  schedule:
+    # Twice a month (1st & 15th at 06:00 UTC) so GitHub's 60-day inactivity pause NEVER triggers
+    - cron: "0 6 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.KEEPALIVE_PAT || github.token }}
+
+      - name: Update heartbeat on main
+        run: |
+          echo "last_keepalive_utc=$(date -u +'%Y-%m-%dT%H:%M:%SZ')" > HEARTBEAT.txt
+          git config user.name "Ali4143"
+          git config user.email "Ali4143@users.noreply.github.com"
+          git add HEARTBEAT.txt
+          git diff --cached --quiet || git commit -m "chore: keepalive heartbeat $(date -u +'%Y-%m-%d')"
+          git push origin main
