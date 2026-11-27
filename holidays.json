@@ -1,0 +1,4 @@
+{
+  "description": "PSX market closure dates (YYYY-MM-DD). Used to exclude holidays from missing-day counts and to skip market-hours runs. Fill this in from the PSX holiday notice each year.",
+  "holidays": []
+}

@@ -1,0 +1,79 @@
+name: psx-vault-market-hours
+
+on:
+  schedule:
+    # Every 15 minutes, Mon-Fri, 09:00-16:45 PKT (04:00-11:45 UTC).
+    # Runs on GitHub's servers. Your PC or browser does not need to be on.
+    - cron: "*/15 4-11 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      retry_failed:
+        description: "Only retry symbols that failed earlier today"
+        type: boolean
+        default: false
+      force:
+        description: "Ignore market hours (for testing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: psx-vault
+  cancel-in-progress: false
+
+jobs:
+  vault:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt websocket-client
+          pip install --no-deps git+https://github.com/rongardF/tvdatafeed.git
+
+      - name: Restore snapshot from data branch
+        run: |
+          mkdir -p vault
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth=1 origin data
+            git archive FETCH_HEAD | tar -x -C vault
+            echo "Restored snapshot: $(du -sh vault | cut -f1)"
+          else
+            echo "No data branch yet. Starting a fresh vault."
+          fi
+
+      - name: Run scraper
+        env:
+          PSX_VAULT_DIR: ${{ github.workspace }}/vault
+          PSX_CONTACT: ${{ vars.PSX_CONTACT }}
+          TV_INDEX_TZ: UTC
+          RETRY_FAILED: ${{ inputs.retry_failed || 'false' }}
+          FORCE: ${{ inputs.force || 'false' }}
+        run: |
+          ARGS=""
+          if [ "$RETRY_FAILED" = "true" ]; then ARGS="$ARGS --retry-failed"; fi
+          if [ "$FORCE" = "true" ]; then ARGS="$ARGS --force"; fi
+          python vault_scraper.py $ARGS
+
+      - name: Publish snapshot to orphan data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd vault
+          git init -q -b data_tmp
+          git config user.name "psx-vault-bot"
+          git config user.email "psx-vault-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "snapshot $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data_tmp:data
