@@ -40,7 +40,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt websocket-client
-          pip install --no-deps git+https://github.com/rongardF/tvdatafeed.git
+          pip install --no-deps git+https://github.com/rongardF/tvdatafeed.git || echo "tvdatafeed optional repo unavailable; continuing with SCS/PSX/Yahoo"
 
       - name: Restore snapshot from data branch
         run: |

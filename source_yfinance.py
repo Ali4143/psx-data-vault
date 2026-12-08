@@ -40,6 +40,27 @@ def fetch_1m(entry: dict, start: pd.Timestamp, end: pd.Timestamp) -> pd.DataFram
         raise SourceError(f"yfinance: {msg}") from exc
 
     if hist is None or hist.empty:
+        try:
+            import requests
+            r = requests.get(
+                f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}",
+                params={"range": "7d", "interval": "1m"},
+                headers={"User-Agent": "Mozilla/5.0"},
+                timeout=10,
+            )
+            if r.status_code == 200:
+                res = ((r.json() or {}).get("chart") or {}).get("result") or []
+                if res:
+                    ts = res[0].get("timestamp") or []
+                    q = ((res[0].get("indicators") or {}).get("quote") or [{}])[0]
+                    if ts and q:
+                        hist = pd.DataFrame(
+                            {"open": q.get("open"), "high": q.get("high"), "low": q.get("low"), "close": q.get("close"), "volume": q.get("volume")},
+                            index=pd.to_datetime(ts, unit="s", utc=True),
+                        ).dropna(subset=["close"])
+        except Exception:
+            hist = None
+    if hist is None or hist.empty:
         return None
     hist = hist.rename(columns=str.lower)
     if not set(COLS).issubset(hist.columns):
