@@ -1,0 +1,3034 @@
+{
+  "days": {
+    "2026-11-27": {
+      "succeeded": [
+        "OGDC",
+        "PPL",
+        "MARI",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "HBL",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "LOTCHEM",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "HINOON",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP",
+        "KSE100",
+        "POL",
+        "MUGHAL"
+      ],
+      "failed": {
+        "MUGAL": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: no bars"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-11-27 22:32:32",
+          "source": "tradingview"
+        },
+        "OGDC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PPL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "MARI": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PSO": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PRL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "ATRL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "NRL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "SNGP": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "HBL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "MCB": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "UBL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "MEBL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "BAHL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "BAFL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "NBP": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "BOP": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "AKBL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "FABL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "LUCK": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "DGKC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "FCCL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "MLCF": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "CHCC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PIOC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "KOHC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "THCCL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "ENGROH": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "EFERT": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "FFC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "FATIMA": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "AHCL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "EPCL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "LOTCHEM": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "DOL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "HUBC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "KEL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "NCPL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "NPL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "KAPCO": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "SYS": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "TRG": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "AIRLINK": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "AVN": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "NETSOL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PTC": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "GLAXO": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "SEARL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "CPHL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "HINOON": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "AGP": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "ABOT": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "INDU": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "HCAR": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "SAZEW": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "GAL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "ISL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PREMA": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "TOMCL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "CEPB": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "UNITY": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "PAEL": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "ILP": {
+          "at": "2026-11-27 22:31:53",
+          "source": "tradingview"
+        },
+        "POL": {
+          "at": "2026-11-27 22:42:16",
+          "source": "tradingview"
+        },
+        "MUGHAL": {
+          "at": "2026-11-27 22:43:00",
+          "source": "tradingview"
+        }
+      },
+      "deferred": []
+    },
+    "2026-11-30": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "HBL",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "LOTCHEM",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "UNITY",
+        "PAEL",
+        "ILP",
+        "CEPB",
+        "HINOON",
+        "PSO"
+      ],
+      "failed": {
+        "ENGROH": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: no bars",
+        "PTC": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: no bars"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "OGDC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PPL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "MARI": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "POL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PSO": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PRL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "ATRL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "NRL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "SNGP": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "HBL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "MCB": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "UBL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "MEBL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "BAHL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "BAFL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "NBP": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "BOP": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "AKBL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "FABL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "LUCK": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "DGKC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "FCCL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "MLCF": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "CHCC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PIOC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "KOHC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "THCCL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "ENGROH": {
+          "at": "2026-11-30 14:57:14",
+          "source": "tradingview"
+        },
+        "EFERT": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "FFC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "FATIMA": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "AHCL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "EPCL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "LOTCHEM": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "DOL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "HUBC": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "KEL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "NCPL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "NPL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "KAPCO": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "SYS": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "TRG": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "AIRLINK": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "AVN": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "NETSOL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PTC": {
+          "at": "2026-11-30 14:57:14",
+          "source": "tradingview"
+        },
+        "GLAXO": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "SEARL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "CPHL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "HINOON": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "AGP": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "ABOT": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "INDU": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "HCAR": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "SAZEW": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "GAL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "MUGHAL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "ISL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PREMA": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "TOMCL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "UNITY": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "PAEL": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "ILP": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        },
+        "CEPB": {
+          "at": "2026-11-30 16:09:14",
+          "source": "tradingview"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-01": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "LOTCHEM",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "HINOON",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP"
+      ],
+      "failed": {
+        "HBL": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: yfinance: 'tradingPeriods'",
+        "TRG": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: yfinance: 'tradingPeriods'",
+        "ISL": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: paused until 2026-12-01 16:23:01"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "OGDC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "PPL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "MARI": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "POL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "PSO": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "PRL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "ATRL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "NRL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "SNGP": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "HBL": {
+          "at": "2026-12-01 13:43:06",
+          "source": "tradingview"
+        },
+        "MCB": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "UBL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "MEBL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "BAHL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "BAFL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "NBP": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "BOP": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "AKBL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "FABL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "LUCK": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "DGKC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "FCCL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "MLCF": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "CHCC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "PIOC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "KOHC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "THCCL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "ENGROH": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "EFERT": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "FFC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "FATIMA": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "AHCL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "EPCL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "LOTCHEM": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "DOL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "HUBC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "KEL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "NCPL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "NPL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "KAPCO": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "SYS": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "TRG": {
+          "at": "2026-12-01 13:43:06",
+          "source": "tradingview"
+        },
+        "AIRLINK": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "AVN": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "NETSOL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "PTC": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "GLAXO": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "SEARL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "CPHL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "HINOON": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "AGP": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "ABOT": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "INDU": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "HCAR": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "SAZEW": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "GAL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "MUGHAL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "ISL": {
+          "at": "2026-12-01 13:43:06",
+          "source": "tradingview"
+        },
+        "PREMA": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "TOMCL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "CEPB": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "UNITY": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "PAEL": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        },
+        "ILP": {
+          "at": "2026-12-01 16:08:46",
+          "source": "tradingview"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-02": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "HBL",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "LOTCHEM",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "HINOON",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "ILP",
+        "SNGP",
+        "MCB",
+        "FFC",
+        "PAEL"
+      ],
+      "failed": {
+        "AVN": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: no bars"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "OGDC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PPL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "MARI": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "POL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PSO": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PRL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "ATRL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "NRL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "SNGP": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "HBL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "MCB": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "UBL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "MEBL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "BAHL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "BAFL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "NBP": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "BOP": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "AKBL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "FABL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "LUCK": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "DGKC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "FCCL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "MLCF": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "CHCC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PIOC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "KOHC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "THCCL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "ENGROH": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "EFERT": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "FFC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "FATIMA": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "AHCL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "EPCL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "LOTCHEM": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "DOL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "HUBC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "KEL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "NCPL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "NPL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "KAPCO": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "SYS": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "TRG": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "AIRLINK": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "AVN": {
+          "at": "2026-12-02 13:27:26",
+          "source": "tradingview"
+        },
+        "NETSOL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PTC": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "GLAXO": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "SEARL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "CPHL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "HINOON": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "AGP": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "ABOT": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "INDU": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "HCAR": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "SAZEW": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "GAL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "MUGHAL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "ISL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PREMA": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "TOMCL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "CEPB": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "UNITY": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "PAEL": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        },
+        "ILP": {
+          "at": "2026-12-02 15:59:29",
+          "source": "tradingview"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-03": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "HBL",
+        "MCB",
+        "MEBL",
+        "BAHL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "LOTCHEM",
+        "DOL",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP",
+        "PSO",
+        "UBL",
+        "BAFL",
+        "HUBC"
+      ],
+      "failed": {
+        "HINOON": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: yfinance: 'tradingPeriods'"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "OGDC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PPL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "MARI": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "POL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PSO": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PRL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "ATRL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "NRL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "SNGP": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "HBL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "MCB": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "UBL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "MEBL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "BAHL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "BAFL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "NBP": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "BOP": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "AKBL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "FABL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "LUCK": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "DGKC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "FCCL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "MLCF": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "CHCC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PIOC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "KOHC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "THCCL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "ENGROH": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "EFERT": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "FFC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "FATIMA": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "AHCL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "EPCL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "LOTCHEM": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "DOL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "HUBC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "KEL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "NCPL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "NPL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "KAPCO": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "SYS": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "TRG": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "AIRLINK": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "AVN": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "NETSOL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PTC": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "GLAXO": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "SEARL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "CPHL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "HINOON": {
+          "at": "2026-12-03 13:53:43",
+          "source": "tradingview"
+        },
+        "AGP": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "ABOT": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "INDU": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "HCAR": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "SAZEW": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "GAL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "MUGHAL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "ISL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PREMA": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "TOMCL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "CEPB": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "UNITY": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "PAEL": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        },
+        "ILP": {
+          "at": "2026-12-03 16:20:05",
+          "source": "tradingview"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-04": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "HBL",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "LOTCHEM",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP",
+        "NBP",
+        "SNGP",
+        "AVN"
+      ],
+      "failed": {
+        "HINOON": "scs: skipped (SCS adapter not configured: implement fetch_1m in source_scs.py) | psx: skipped (HTTP 404) | tradingview: no bars | yfinance: yfinance: 'tradingPeriods'"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "OGDC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PPL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "MARI": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "POL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PSO": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PRL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "ATRL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "NRL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "SNGP": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "HBL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "MCB": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "UBL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "MEBL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "BAHL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "BAFL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "BOP": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "AKBL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "FABL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "LUCK": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "DGKC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "FCCL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "MLCF": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "CHCC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PIOC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "KOHC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "THCCL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "ENGROH": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "EFERT": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "FFC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "FATIMA": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "AHCL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "EPCL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "LOTCHEM": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "DOL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "HUBC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "KEL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "NCPL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "NPL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "KAPCO": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "SYS": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "TRG": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "AIRLINK": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "AVN": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "NETSOL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PTC": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "GLAXO": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "SEARL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "CPHL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "HINOON": {
+          "at": "2026-12-04 15:14:45",
+          "source": "tradingview"
+        },
+        "AGP": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "ABOT": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "INDU": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "HCAR": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "SAZEW": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "GAL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "MUGHAL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "ISL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PREMA": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "TOMCL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "CEPB": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "UNITY": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "PAEL": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "ILP": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        },
+        "NBP": {
+          "at": "2026-12-04 16:18:55",
+          "source": "tradingview"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-08": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "HBL",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "HINOON",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP"
+      ],
+      "failed": {
+        "LOTCHEM": "scs: no bars | psx: skipped (HTTP 404) | tradingview: skipped (tvDatafeed not installed) | yfinance: yfinance: 'tradingPeriods'"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "OGDC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PPL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "MARI": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "POL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PSO": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PRL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "ATRL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "NRL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "SNGP": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "HBL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "MCB": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "UBL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "MEBL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "BAHL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "BAFL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "NBP": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "BOP": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "AKBL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "FABL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "LUCK": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "DGKC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "FCCL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "MLCF": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "CHCC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PIOC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "KOHC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "THCCL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "ENGROH": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "EFERT": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "FFC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "FATIMA": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "AHCL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "EPCL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "DOL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "HUBC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "KEL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "NCPL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "NPL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "KAPCO": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "SYS": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "TRG": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "AIRLINK": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "AVN": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "NETSOL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PTC": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "GLAXO": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "SEARL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "CPHL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "HINOON": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "AGP": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "ABOT": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "INDU": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "HCAR": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "SAZEW": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "GAL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "MUGHAL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "ISL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PREMA": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "TOMCL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "CEPB": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "UNITY": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "PAEL": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        },
+        "ILP": {
+          "at": "2026-12-08 16:13:06",
+          "source": "scs"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-09": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "HBL",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "HINOON",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP"
+      ],
+      "failed": {
+        "LOTCHEM": "scs: no bars | psx: skipped (HTTP 404) | tradingview: skipped (tvDatafeed not installed) | yfinance: yfinance: 'tradingPeriods'"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "OGDC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PPL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "MARI": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "POL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PSO": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PRL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "ATRL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "NRL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "SNGP": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "HBL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "MCB": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "UBL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "MEBL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "BAHL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "BAFL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "NBP": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "BOP": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "AKBL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "FABL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "LUCK": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "DGKC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "FCCL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "MLCF": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "CHCC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PIOC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "KOHC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "THCCL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "ENGROH": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "EFERT": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "FFC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "FATIMA": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "AHCL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "EPCL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "DOL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "HUBC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "KEL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "NCPL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "NPL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "KAPCO": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "SYS": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "TRG": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "AIRLINK": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "AVN": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "NETSOL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PTC": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "GLAXO": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "SEARL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "CPHL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "HINOON": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "AGP": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "ABOT": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "INDU": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "HCAR": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "SAZEW": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "GAL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "MUGHAL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "ISL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PREMA": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "TOMCL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "CEPB": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "UNITY": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "PAEL": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        },
+        "ILP": {
+          "at": "2026-12-09 16:15:49",
+          "source": "scs"
+        }
+      },
+      "deferred": []
+    },
+    "2026-12-10": {
+      "succeeded": [
+        "KSE100",
+        "OGDC",
+        "PPL",
+        "MARI",
+        "POL",
+        "PSO",
+        "PRL",
+        "ATRL",
+        "NRL",
+        "SNGP",
+        "HBL",
+        "MCB",
+        "UBL",
+        "MEBL",
+        "BAHL",
+        "BAFL",
+        "NBP",
+        "BOP",
+        "AKBL",
+        "FABL",
+        "LUCK",
+        "DGKC",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "PIOC",
+        "KOHC",
+        "THCCL",
+        "ENGROH",
+        "EFERT",
+        "FFC",
+        "FATIMA",
+        "AHCL",
+        "EPCL",
+        "DOL",
+        "HUBC",
+        "KEL",
+        "NCPL",
+        "NPL",
+        "KAPCO",
+        "SYS",
+        "TRG",
+        "AIRLINK",
+        "AVN",
+        "NETSOL",
+        "PTC",
+        "GLAXO",
+        "SEARL",
+        "CPHL",
+        "HINOON",
+        "AGP",
+        "ABOT",
+        "INDU",
+        "HCAR",
+        "SAZEW",
+        "GAL",
+        "MUGHAL",
+        "ISL",
+        "PREMA",
+        "TOMCL",
+        "CEPB",
+        "UNITY",
+        "PAEL",
+        "ILP"
+      ],
+      "failed": {
+        "LOTCHEM": "scs: no bars | psx: skipped (HTTP 404) | tradingview: skipped (tvDatafeed not installed) | yfinance: yfinance: 'tradingPeriods'"
+      },
+      "last_ok": {
+        "KSE100": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "OGDC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PPL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "MARI": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "POL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PSO": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PRL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "ATRL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "NRL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "SNGP": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "HBL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "MCB": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "UBL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "MEBL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "BAHL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "BAFL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "NBP": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "BOP": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "AKBL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "FABL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "LUCK": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "DGKC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "FCCL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "MLCF": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "CHCC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PIOC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "KOHC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "THCCL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "ENGROH": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "EFERT": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "FFC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "FATIMA": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "AHCL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "EPCL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "DOL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "HUBC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "KEL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "NCPL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "NPL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "KAPCO": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "SYS": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "TRG": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "AIRLINK": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "AVN": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "NETSOL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PTC": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "GLAXO": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "SEARL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "CPHL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "HINOON": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "AGP": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "ABOT": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "INDU": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "HCAR": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "SAZEW": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "GAL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "MUGHAL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "ISL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PREMA": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "TOMCL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "CEPB": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "UNITY": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "PAEL": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        },
+        "ILP": {
+          "at": "2026-12-10 14:39:57",
+          "source": "scs"
+        }
+      },
+      "deferred": []
+    }
+  },
+  "breakers": {
+    "tradingview": {
+      "blocks": 0,
+      "strikes": 0,
+      "open_until": null,
+      "reason": ""
+    },
+    "yfinance": {
+      "blocks": 0,
+      "strikes": 1,
+      "open_until": "2026-12-10 12:38:30",
+      "reason": "yfinance: 'tradingPeriods'"
+    },
+    "scs": {
+      "blocks": 0,
+      "strikes": 0,
+      "open_until": null,
+      "reason": ""
+    },
+    "psx": {
+      "blocks": 0,
+      "strikes": 1,
+      "open_until": null,
+      "reason": ""
+    }
+  },
+  "last_run": {
+    "at": "2026-12-10 14:39:57",
+    "mode": "full",
+    "attempted": 65,
+    "ok": 64,
+    "failed": 1,
+    "deferred": 0
+  },
+  "last_sync_pkt": "2026-12-10 14:39:57"
+}
